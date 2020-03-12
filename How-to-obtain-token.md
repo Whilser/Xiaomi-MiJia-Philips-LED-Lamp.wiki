@@ -1,0 +1,1 @@
+Try to use modified MiHome app for Android https://cloud.mail.ru/public/33J3/t817u4Snr. You will find the token in the information about the network.
